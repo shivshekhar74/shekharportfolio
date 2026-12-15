@@ -1,0 +1,105 @@
+export const skills = [
+  {
+    title: "Mobile Development",
+    tags: [
+      "Android SDK",
+      "Kotlin",
+      "Java",
+      "Flutter",
+      "Dart",
+      "Kotlin Multiplatform",
+      "Jetpack Compose",
+      "XML",
+      "Responsive Mobile UI",
+      "Reusable Widgets",
+    ],
+  },
+  {
+    title: "Web Development",
+    tags: [
+      "React.js",
+      "HTML5",
+      "CSS3",
+      "Component-Based Development",
+      "Responsive Web Development",
+      "End-to-End Frontend Development",
+    ],
+  },
+  {
+    title: "Architecture & Design Patterns",
+    tags: [
+      "MVVM",
+      "Clean Architecture",
+      "Modular Architecture",
+      "Repository Pattern",
+      "SOLID Principles",
+      "GetX",
+      "Dependency Injection",
+    ],
+  },
+  {
+    title: "Android Jetpack & Data",
+    tags: [
+      "Kotlin Coroutines",
+      "Kotlin Flow",
+      "Room Database",
+      "Lifecycle Components",
+      "SQLite",
+    ],
+  },
+  {
+    title: "Backend & Integration",
+    tags: [
+      "REST APIs",
+      "Retrofit",
+      "JSON",
+      "XML",
+      "Firebase Realtime Database",
+      "Firebase Analytics",
+    ],
+  },
+  {
+    title: "Mobile Services",
+    tags: [
+      "Firebase Cloud Messaging",
+      "Push Notifications",
+      "Google Maps",
+      "GPS",
+      "Location-Based Services",
+      "CameraX",
+    ],
+  },
+  {
+    title: "Advanced Technologies",
+    tags: [
+      "MediaPipe FaceMesh",
+      "Augmented Reality",
+      "Real-Time Face Tracking",
+      "3D GLB Model Rendering",
+    ],
+  },
+  {
+    title: "Development Tools",
+    tags: [
+      "Android Studio",
+      "VS Code",
+      "IntelliJ IDEA",
+      "Git",
+      "GitHub",
+      "Bitbucket",
+      "Jenkins",
+      "Postman",
+      "JIRA",
+    ],
+  },
+  { title: "Deployment", tags: ["Google Play Store", "Apple App Store"] },
+  {
+    title: "AI & Emerging Technologies — Areas of Interest",
+    tags: [
+      "LLM APIs",
+      "AI-Powered Mobile Applications",
+      "Intelligent Mobile Experiences",
+      "AI API Integration",
+    ],
+  },
+];

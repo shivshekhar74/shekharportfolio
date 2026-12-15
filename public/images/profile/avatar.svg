@@ -1,0 +1,28 @@
+<svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialGradient id="sky" cx=".64" cy=".63" r=".72"><stop stop-color="#ffe0c6"/><stop offset=".33" stop-color="#e988fb"/><stop offset=".63" stop-color="#6b43dd"/><stop offset="1" stop-color="#101439"/></radialGradient>
+<linearGradient id="coat" x2="1" y2=".25"><stop stop-color="#7354eb"/><stop offset=".45" stop-color="#202050"/><stop offset="1" stop-color="#090c23"/></linearGradient>
+<linearGradient id="rim"><stop stop-color="#6ebdff"/><stop offset=".53" stop-color="#956efe"/><stop offset="1" stop-color="#ffcaff"/></linearGradient>
+<pattern id="stars" width="143" height="99" patternUnits="userSpaceOnUse"><path stroke="#fff" opacity=".7" stroke-linecap="round" stroke-width="2" d="M20 31h.1M80 75h.1M113 9h.1M52 57h.1"/><path stroke="#fff" stroke-linecap="round" d="M12 75h.1M106 62h.1M42 6h.1M70 20h.1M91 40h.1"/></pattern>
+</defs>
+<rect width="500" height="500" fill="url(#sky)"/><rect width="500" height="500" fill="url(#stars)"/>
+<circle cx="374" cy="197" r="49" fill="#fff1ed" opacity=".88"/>
+<path fill="#ffdafa" opacity=".55" d="M0 203l151-6-56 6 54 2H0M500 224l-122 5 68 1-113 7 167-2M320 109l86-52-78 50z"/>
+<path fill="#8051ca" d="M0 227l68 35 60-9 185 54 78-33 17 4 92-38v260H0"/>
+<path fill="#4c38ab" d="M0 252l98 49 77-23 183 54 60-31 26-4 56-29v232H0"/>
+<path fill="#262469" d="M0 292l123 48 142 88 235-113v185H0"/>
+<path fill="#101538" d="M0 334l195 95 305-66v137H0"/>
+<!-- backlit silhouette -->
+<path fill="#0b0c24" stroke="url(#rim)" stroke-width="4" d="M157 320l20-64q-31-31-34-89l-11 10 14-39-10 4q7-26 36-44l-20 1q21-21 61-23l-13-7q23-5 47 0l47-16-12 13q36-2 54-20l-6 20 18-9q2 16-8 29l14-6q-1 24-24 39l9-2-17 23 9 27-6 24 21 34q4 7-15 11l1 12-8 5 5 6-7 10q2 30-21 26l-37-5-6 53z"/>
+<path fill="#292156" d="M145 152q17-54 110-70l-18 8 80-13-49 20q-91 7-123 55M153 175l21-31-12 11q38-48 119-48l-65 24-27 86-21 21zM270 290l-12-4 29-30-10 14 29 20z"/>
+<path d="M239 192l74-16 43 2-11 25q-5 7-20 3l-11-24" fill="none" stroke="#0b0b23" stroke-width="6"/><path d="M253 187l62-12 38 2" stroke="#ffb6fe" stroke-width="2" fill="none"/>
+<!-- headphones -->
+<path d="M206 202q-17-126 73-110" fill="none" stroke="#090b22" stroke-width="20"/><path d="M202 193q-8-108 70-102" fill="none" stroke="url(#rim)" stroke-width="5"/>
+<g transform="rotate(-13 214 209)"><rect x="177" y="164" width="79" height="101" rx="36" fill="#06091c"/><rect x="174" y="170" width="65" height="90" rx="31" fill="url(#coat)" stroke="#594eb9" stroke-width="3"/><rect x="182" y="179" width="47" height="71" rx="23" fill="#141432" stroke="url(#rim)" stroke-width="3"/><path d="M197 218l9-12 8 7-9 11z" fill="#af98ff"/></g>
+<!-- hood -->
+<path fill="url(#coat)" stroke="url(#rim)" stroke-width="4" d="M34 503q5-68 73-110-29-23 2-74l-1-18 42-43q14-12 52 6l92 56 26 4-4 18 21 37 75 124"/>
+<path fill="#0a0d25" d="M43 500q29-91 156-100l-87-25 106 6-97-69q21-47 75-35l-24-14 114 60 25 37-26-14 30 47 44 107"/>
+<path fill="#433685" d="M103 371q-7-49 43-76l-15 16 96 65-84-41 16 18-34-11zM71 481q50-71 157-75l-71 26 47 1z"/>
+<path fill="#9565ed" d="M147 271l28-10 83 44-84-32-55 34zM273 324l38 13 15 31zM315 390l28 9 51 91z"/>
+<path fill="none" stroke="#524799" stroke-width="4" d="M257 245q-29 58 29 108t12 131"/>
+</svg>
