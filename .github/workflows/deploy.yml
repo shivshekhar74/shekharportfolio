@@ -1,0 +1,61 @@
+name: Deploy portfolio
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: portfolio-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Upload build over explicit FTPS
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          python3 - <<'PY'
+          import ftplib, os, pathlib, ssl
+          for key in ('FTP_HOST', 'FTP_USER', 'FTP_PASSWORD'):
+              if not os.getenv(key):
+                  raise SystemExit(f'Missing secret {key}')
+          os.chdir('dist')
+          with ftplib.FTP_TLS(context=ssl.create_default_context(), timeout=60) as ftp:
+              ftp.connect(os.environ['FTP_HOST'], 21)
+              ftp.login(os.environ['FTP_USER'], os.environ['FTP_PASSWORD'])
+              ftp.prot_p()
+              def upload(path):
+                  with path.open('rb') as source:
+                      ftp.storbinary('STOR ' + path.name, source)
+              def publish(folder):
+                  for path in sorted(folder.iterdir()):
+                      if path == pathlib.Path('index.html'):
+                          continue
+                      if path.is_dir():
+                          try:
+                              ftp.mkd(path.name)
+                          except ftplib.error_perm:
+                              pass  # Existing directories must still pass cwd.
+                          ftp.cwd(path.name)
+                          publish(path)
+                          ftp.cwd('..')
+                      else:
+                          upload(path)
+              publish(pathlib.Path('.'))
+              upload(pathlib.Path('index.html'))
+          PY
